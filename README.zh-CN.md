@@ -4,11 +4,20 @@
 [![Codex](https://img.shields.io/badge/Codex-skill-0A7CFF)](skills/claude-lane-coding)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-optional%20CLI-black)](skills/claude-lane-coding)
 
-**Claude Lane Coding** 是一个 Codex 侧 companion skill，用来让 Codex 与 Claude Code 进行多智能体协作。它让 Codex 可以通过共享的 `.agent-handoff/` 目录请求 Claude 进行方案设计、代码审查、合并、验证，或承担独立实现分支。
+**Claude Lane Coding** 是 Codex 侧 skill：**Codex 调用 Claude**。它让 Codex 可以通过共享的 `.agent-handoff/` 目录请求 Claude 进行方案设计、代码审查、合并、验证，或承担独立实现分支。
 
 [English README](README.md)
 
-> 这个仓库只放 Codex 侧的 `claude-lane-coding` skill。Claude 侧 companion 是 [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill)。
+> 配套关系：`claude-lane-coding` 用于 **Codex -> Claude**；配套仓库 [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill) 用于 **Claude -> Codex**。
+
+## 两个 Skill 的区别
+
+| 仓库 | 安装位置 | 调用方向 | 用途 |
+| --- | --- | --- | --- |
+| [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill) | Claude Code | Claude -> Codex | Claude 设计、拆分任务、调用 Codex、审查并合并 |
+| [claude-lane-coding](https://github.com/ecokater/claude-lane-coding) | Codex | Codex -> Claude | Codex 请求 Claude 设计、审查、合并、验证，或承担 Claude lane |
+
+这个仓库只包含 Codex 侧的 `claude-lane-coding` skill。
 
 ## 亮点
 
@@ -156,7 +165,7 @@ node "$HOME/.codex/skills/claude-lane-coding/scripts/ask-claude.mjs" --mode revi
 
 ## 相关项目
 
-- Claude 侧 skill：[dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill)
+- Claude 侧 companion skill：[dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill)
 
 ## License
 
