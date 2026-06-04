@@ -4,11 +4,20 @@
 [![Codex](https://img.shields.io/badge/Codex-skill-0A7CFF)](skills/claude-lane-coding)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-optional%20CLI-black)](skills/claude-lane-coding)
 
-**Claude Lane Coding** is a Codex-side companion skill for multi-agent development with Claude Code. It lets Codex request Claude design, review, merge, verification, or a separate Claude implementation lane through a shared `.agent-handoff/` folder.
+**Claude Lane Coding** is the Codex-side skill: **Codex calls Claude**. It lets Codex request Claude design, review, merge, verification, or a separate Claude implementation lane through a shared `.agent-handoff/` folder.
 
 [中文说明](README.zh-CN.md)
 
-> This repository contains only the Codex-side `claude-lane-coding` skill. The Claude-side companion is [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill).
+> Pairing model: `claude-lane-coding` is for **Codex -> Claude**. The companion repository [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill) is for **Claude -> Codex**.
+
+## Two Skills, Two Directions
+
+| Repository | Installed Into | Direction | Purpose |
+| --- | --- | --- | --- |
+| [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill) | Claude Code | Claude -> Codex | Claude designs, splits lanes, calls Codex, reviews and merges |
+| [claude-lane-coding](https://github.com/ecokater/claude-lane-coding) | Codex | Codex -> Claude | Codex requests Claude design, review, merge, verification, or a Claude lane |
+
+This repository contains only the Codex-side `claude-lane-coding` skill.
 
 ## Highlights
 
@@ -156,7 +165,7 @@ node "$HOME/.codex/skills/claude-lane-coding/scripts/ask-claude.mjs" --mode revi
 
 ## Related Project
 
-- Claude-side skill: [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill)
+- Claude-side companion skill: [dual-lane-coding.skill](https://github.com/ecokater/dual-lane-coding.skill)
 
 ## License
 
