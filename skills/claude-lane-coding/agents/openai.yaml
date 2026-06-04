@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Lane Coding"
+  short_description: "Request Claude design and review"
+  default_prompt: "Use claude-lane-coding to ask Claude for design, review, merge, or verification through .agent-handoff."
